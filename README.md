@@ -1,11 +1,14 @@
-# Big Idea
+# Overview
+Insects were recordedly vanishing around the world. This disappearance was first noticed by the diminishing amounts of bugs hitting windshields.
+This study is often referred to as the windshield phenomenon which is the noticable drop in insects hitting windshields. Unfortunately, there is
+not much data collected on this phenomenon. The best collection of data found comes from a study which took place in Kradhede on the Danish countryside between 1997 to 2018. 
 
-Insects are disappearing from the Danish countryside. On the same 1.2 km road in Kraghede, the average number of insects hitting a car windshield fell by about 70% from 1997–2007 to 2008–2018. Comparing averages instead of single years matters here, because the first year (1997) was unusually high and would exaggerate the drop to over 90%.
+The idea of this dashboard is to find specific times which correlate with dates of large ecological events that could have caused this decline within that region.
 
-This dashboard asks whether that drop is real or just seasonal changes. The decline shows up in June, July and August and at the same temperatures, so seasonal changes alone does not explain it.
+The data does contain flaws. Data collected between 1997-1999 appears to be largely inconsistent in its collection which contains a rather large spike which cannot be explained prior. This data can be excluded within the dashboard. This dashboard asks whether the long term drop between 2000-2018 is real or just seasonal changes. The major decline shows up in June, July, and August however, this does not prove that season explains it.
 
-The data has flaws: 9 copied years (excluded here), frequent car changes and a single person counting by eye. So the exact size of the drop is uncertain, but the downward trend matches wider evidence of insect decline across Europe.
+Around the start of this study there were several events. Most notably Cyclone Anatol which ripped through the country side, however, the data does not show a relevant correlation. If anything there was a spike(which the current data does not prove a cause) which could be a result of higher humidity where insects thrive.
 
-## Highly Possible Cause
+I continued to look into possible laws or regulations regarding pesticides which could have resulted in this phenomenon, however, I found the opposite of what I was expecting. I found that Denmark had tightened their laws and restricted many pesticides.
 
-The biggest drop lines up with a shift in weather around 1998–2002. The high counts of 1997 came from warm drive days averaging 19.1 °C. By 2002, drive days averaged 16.2 °C, and no later year returned to 1997's warmth. This turbulent stretch included Hurricane Anatol (December 1999), Denmark's most severe storm of the century. A change of car after 1999 may also have played a part, and this dataset cannot fully separate these factors.
+While continuing to look into this study, I was surprised to find that the paper associated with this data was retracted due to complaints of compromised data integrity. With that said, I was not able to find meaningful correlation as I can now no longer trust the data source.
